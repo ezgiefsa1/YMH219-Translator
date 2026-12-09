@@ -1,0 +1,29 @@
+# Visual Studio / .NET derleme klasörleri
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Kullanıcıya özel dosyalar
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+
+# Yerel ayar dosyası (e-posta gibi kişisel bilgi içerir, depoya YÜKLENMEZ)
+# Örneği: YMH219-Translator/ayarlar.ornek.json
+ayarlar.json
+
+# Uygulamanın dışa aktardığı çeviri geçmişi
+ceviri_gecmisi*.txt
+
+# Diğer
+*.log
+*.cache

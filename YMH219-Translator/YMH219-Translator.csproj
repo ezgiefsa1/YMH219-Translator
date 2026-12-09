@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>YMH219_Translator</RootNamespace>
+    <AssemblyName>YMH219-Translator</AssemblyName>
+    <Product>YMH219-Translator</Product>
+    <Description>Çok Dilli Sözlük ve Çeviri (MyMemory API) - YMH219 Nesne Tabanlı Programlama</Description>
+    <Copyright>Copyright © 2026</Copyright>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <!-- Yerel ayar dosyası varsa çıktı klasörüne kopyalanır. Bu dosya .gitignore ile depoya yüklenmez. -->
+  <ItemGroup>
+    <None Update="ayarlar.json" Condition="Exists('ayarlar.json')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
